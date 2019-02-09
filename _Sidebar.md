@@ -1,4 +1,0 @@
-
-### Installation
-### ForensicCopy
-### Live Response
