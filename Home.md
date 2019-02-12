@@ -1,4 +1,4 @@
-The current scope of [Invoke-LiveResponse](https://mgreen27.github.io/posts/2018/01/14/Invoke-LiveResponse.html) is a live response tool for targeted collection. There are two main modes of use in Invoke-LiveResponse and both are configured by a variety of command line switches.
+The current scope of Invoke-LiveResponse is a live response tool for targeted collection. There are two main modes of use in Invoke-LiveResponse and both are configured by a variety of command line switches.
 
 ### [ForensicCopy](ForensicCopy) 
 * Copy artefacts for parsing and analysis in Raw or Windows API mode
