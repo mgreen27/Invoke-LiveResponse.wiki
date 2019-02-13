@@ -20,7 +20,7 @@ The current scope of Invoke-LiveResponse is a live response tool for targeted co
 * Results consist of the standard out from the executed content, redirected from the collection machine to a local Results folder as ScriptName.txt.
 * Operationalise new capability easily by dropping in new content with desired StdOut.
 
-#### Can be run:
-* Over WinRM (original use)
+### [Execution](Execution) 
+* Over WinRM
 * Locally by leveraging the -WriteSctiptBlock -LocalOut:$True switches to build a local collection script.
 * Invoke-LiveResponse supports Powershell 2.0 targets and above (excluding custom content)
