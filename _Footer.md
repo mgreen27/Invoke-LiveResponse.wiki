@@ -1,1 +1,1 @@
-Invoke-LiveResponse [Wiki](https://github.com/mgreen27/Invoke-LiveResponse/wiki) | [Code](https://github.com/mgreen27/Invoke-LiveResponse)
+Invoke-LiveResponse [Wiki home](https://github.com/mgreen27/Invoke-LiveResponse/wiki) | [Code](https://github.com/mgreen27/Invoke-LiveResponse)
